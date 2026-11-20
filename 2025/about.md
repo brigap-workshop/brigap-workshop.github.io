@@ -10,4 +10,4 @@ You can find more information on the relevant [page](/2022/index).
 The BriGap-2 workshop is an offshoot of the monthly online [ILFC seminar](https://ilfc.github.io/), also organized by Timothée Bernard and Grégoire Winterstein.
 The online seminar is open to the general public.
 
-The BriGap-2 workshop is funded by [RT LIFT2](https://gdr-lift.loria.fr/), a France-based research group aiming to bring together researchers in computational linguistics, formal linguistics, and field linguistics around shared questions, data, and tools.
+The BriGap-2 workshop is funded by [RT LIFT2](https://project.inria.fr/lift2/), a France-based research group aiming to bring together researchers in computational linguistics, formal linguistics, and field linguistics around shared questions, data, and tools.

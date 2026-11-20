@@ -90,6 +90,6 @@ They can be reached via __brigapworkshop@gmail.com__.
 - He Zhou
 
 ## Support
-The BriGap-3 workshop is funded by [RT LIFT2](https://gdr-lift.loria.fr/), [LLF](http://www.llf.cnrs.fr/en), and [InIdEx EFL](https://efl.u-pariscite.fr/).
+The BriGap-3 workshop is funded by [RT LIFT2](https://project.inria.fr/lift2/), [LLF](http://www.llf.cnrs.fr/en), and [InIdEx EFL](https://efl.u-pariscite.fr/).
 
 More on the [About page](about.md).
