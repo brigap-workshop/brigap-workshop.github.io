@@ -15,6 +15,6 @@ After
 a successful [first edition at ESSLLI in 2022](2022/index), 
 [a second installment at IWCS in 2025](2025/index), 
 and [a third iteration as a standalone event in Paris in 2026](2026/index), 
-we are now organising a fourth edition.
+we are now organising [a fourth edition, collocated with ACL in Kyōto on 18 August 2027](2027/index).
 
 BriGap branches out of the [monthly online seminar on the interactions between formal linguistic and computational linguistics (ILFC)](https://ilfc.github.io/) organized since 2021.
