@@ -40,13 +40,13 @@ Please be aware that to submit on OpenReview, you need an OpenReview profile, an
 While it is often syntactically correct and coherent to some extent, the text produced by current generative AI systems falls below our expectations in terms of depth, clarity, and precision. Conceptual clarity and argumentation will be key criteria in the evaluation of submissions. We therefore **strongly** discourage the use of AI systems.  
 In addition, the detection of any hallucinations in a submission (whether in the bibliography or elsewhere) will lead to rejection, regardless of the other qualities of the text.
 
-As mentionned above, the camera-ready version allows one additional page to address reviewers' comments.
+As mentioned above, the camera-ready version allows one additional page to address reviewers' comments.
 That is, short and long papers may be up to 5-page and 9-page long respectively.
 
 ### Important dates
 - Submission deadline: ~~Monday, 27 April~~ Sunday, 3 May, 2026 (23:59 AoE)
 - Notification of acceptance: ~~Monday, 11~~ Monday, 18 May 2026
-- Camera-ready deadline (for archival submisions only): Thursday, 11 June 2026 (23:59 AoE)
+- Camera-ready deadline (for archival submissions only): Thursday, 11 June 2026 (23:59 AoE)
 - [Registration](https://framaforms.org/registration-for-brigap-3-1778603461) deadline: Monday, 22 June 2026 (23:59 Paris time)
 - Event: Saturday, 11 July, 2026
 

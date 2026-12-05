@@ -8,7 +8,7 @@ layout: default_2026
 [Proceedings!](https://aclanthology.org/2026.brigap-1.0/)
 
 #### A graph-based analysis of semantic types and coercion in contextualized word embeddings
-Long Chen, Deniz Ekin Yavas_  
+_Long Chen, Deniz Ekin Yavas_  
 **Abstract:** Semantic type mismatch between a noun and its context is central to coercion phenomena. This paper introduces a graph-based method to examine how lexical and contextual type information is reflected in word embeddings. We select nouns from ten semantic types, annotate corpus instances for type matching (matching vs. coercion vs. other mismatch vs. unrestricted), and construct graphs using BERT and sense-enhanced embeddings. Two metrics—Neighbor Type Probability (NTP) and Neighbor Type Entropy (NTE)—are proposed to analyze neighborhood type distributions. Results show that graphs constructed with sense-enhanced embeddings reflect semantic type information better, and matching and mismatch sentences can be distinguished through the proposed metrics.
 
 #### Artificial Language Learning Paradigm Reveals Pragmatic Blind Spots in Vision-Language Models
