@@ -6,7 +6,7 @@ layout: default_2027
 
 **Venue:** ACL 2027, Kyōto, Japan  
 **Date:** 18 August, 2027  
-**Event website:** [https://brigap-workshop.github.io/2027/](https://brigap-workshop.github.io/2027/)
+**Event website:** [https://brigap-workshop.github.io/](https://brigap-workshop.github.io/)
 
 BriGap-4 is a venue for formal linguists, computational linguists, and NLP scientists to meet: what fruitful interactions can we have? How do we build upon each other’s work?
 
