@@ -49,7 +49,7 @@ In particular, we will accept:
 
 For archival submissions and work-in-progress, please use the ACL style templates available here: [https://github.com/acl-org/acl-style-files](https://github.com/acl-org/acl-style-files)
 
-We accept both direct submissions as well as pre-reviewed papers through ARR:
+We accept both direct submissions and papers already reviewed through ACL Rolling Review (ARR):
 - Direct submission link: [https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/BriGap-4](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/BriGap-4)
 - ARR commitment link: [https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/BriGap-4_ARR_Commitment](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/BriGap-4_ARR_Commitment)
 
