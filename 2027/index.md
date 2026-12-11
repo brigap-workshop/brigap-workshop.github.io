@@ -59,7 +59,7 @@ While it is often syntactically correct and coherent to some extent, the text pr
 In addition, the detection of any hallucinations in a submission (whether in the bibliography or elsewhere) will lead to rejection, regardless of the other qualities of the text.
 
 ### Important dates
-- Submission deadline: Thursday, 8 April 2027 (23:59 AoE)
+- Direct submission deadline: Thursday, 8 April 2027 (23:59 AoE)
 - Commitment deadline for ARR papers: Thursday, 20 May 2027 (23:59 AoE)
 - Notification of acceptance: Tuesday, 25 May 2027 (23:59 AoE)
 - Camera-ready deadline: Saturday, 12 June 2027 (23:59 AoE)
