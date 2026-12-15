@@ -55,7 +55,7 @@ We accept both direct submissions and papers already reviewed through ACL Rollin
 
 Please be aware that to submit on OpenReview, you need an OpenReview profile, and that the activation process might take up to two weeks (in case you do not use an institutional email).
 
-While it is often syntactically correct and coherent to some extent, the text produced by current generative AI systems falls below our expectations in terms of depth, clarity, and precision. Conceptual clarity and argumentation will be key criteria in the evaluation of submissions. We therefore **strongly** discourage the use of AI systems.  
+While it is often syntactically correct and coherent to some extent, the text produced by current generative AI systems falls below our expectations in terms of depth, clarity, and precision. Conceptual clarity and argumentation will be key criteria in the evaluation of submissions. We therefore strongly encourage authors to limit their use of AI systems to proofreading and editing.  
 In addition, the detection of any hallucinations in a submission (whether in the bibliography or elsewhere) will lead to rejection, regardless of the other qualities of the text.
 
 ### Important dates
