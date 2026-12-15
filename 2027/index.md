@@ -63,7 +63,7 @@ In addition, the detection of any hallucinations in a submission (whether in the
 - Commitment deadline for ARR papers: Friday, 14 May 2027 (23:59 AoE), i.e., 7 days after ACL notification of acceptance
 - Notification of acceptance: Friday, 21 May 2027 (23:59 AoE)
 - Camera-ready deadline: Saturday, 12 June 2027 (23:59 AoE)
-- Event: Wednesday, 18 August 2027
+- Event: Wednesday, 18 August 2027 (other workshops and tutorials: 17th–19th; main conference: 20th–22nd)
 
 ### Contact
 The event chairs are:
